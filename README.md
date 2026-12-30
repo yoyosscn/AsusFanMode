@@ -88,3 +88,8 @@ ASUS ACPI/ATKACPI 接口的设备号与命令格式参考了 [G-Helper](https://
 ### English
 
 AsusFanMode is a tiny Windows tray utility that lets you cycle an ASUS laptop's fan / performance mode (Silent / Balanced / Turbo) from an **external keyboard** with `Ctrl+Shift+F5`, by calling the ASUS ATKACPI interface — the same channel used by G-Helper. Handy when the lid is closed and you can't reach the built-in `Fn+F5`. No install, no admin, no BIOS flashing.
+
+---
+
+> 脚本由 Deepseek-V4.1-Flash-1017 驱动，爱来自大肥鱼。
+
