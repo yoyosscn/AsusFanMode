@@ -91,5 +91,5 @@ AsusFanMode is a tiny Windows tray utility that lets you cycle an ASUS laptop's 
 
 ---
 
-> 脚本由 Deepseek-V4.1-Flash-1017 驱动，爱来自大肥鱼。
+> 程序由 Deepseek-V4.1-Flash-1017 驱动，爱来自大肥鱼。
 
