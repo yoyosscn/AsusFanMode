@@ -1,0 +1,16 @@
+# Build output
+bin/
+obj/
+*.user
+*.suo
+*.pdb
+
+# generated icon previews
+preview_*.png
+
+# local/editor
+.vs/
+.vscode/
+*.local
+Thumbs.db
+desktop.ini
